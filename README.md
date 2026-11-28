@@ -10,6 +10,7 @@ src/                         ← la web (esta carpeta es la que se publica)
 ├── index.html               ← página principal
 ├── privacidad.html          ← aviso legal y política de privacidad
 ├── cookies.html             ← política de cookies
+├── condiciones.html         ← condiciones de reserva
 ├── estilos.css
 ├── app.js                   ← menú, galería y calendario de disponibilidad y tarifas
 ├── consentimiento.js        ← aviso de cookies y bloqueo previo al consentimiento
@@ -41,5 +42,3 @@ y con `src` como directorio de salida. Cada cambio en la rama `main` se publica 
 ## Pendiente antes de publicar con el dominio definitivo
 
 - Servir las tipografías Lora y Karla desde la propia web en lugar de Google Fonts.
-- Completar el NIF del titular en el aviso legal.
-- Migrar las condiciones de reserva, que aún enlazan a la web anterior.

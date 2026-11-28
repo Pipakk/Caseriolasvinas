@@ -311,3 +311,26 @@ details p { margin: 0 0 1.1rem; max-width: 65ch; }
 @media (max-width: 520px) { .legal dl { grid-template-columns: 1fr; gap: 0; } .legal dd { margin-bottom: .7rem; } }
 .pendiente { background: #fff3c4; padding: 0 .25em; border-radius: 3px; }
 .volver { font-weight: 700; text-decoration: none; }
+
+/* Listas de equipamiento y normas */
+details ul { margin: 0 0 1.1rem; padding-left: 1.1rem; columns: 14rem 2; column-gap: 2rem; }
+details li { margin-bottom: .3rem; break-inside: avoid; }
+details ul.normas { columns: 1; max-width: 75ch; }
+details ul.normas li { margin-bottom: .6rem; }
+@media (max-width: 520px) { details ul { columns: 1; } }
+
+/* Galería sin huecos y trío de gastronomía */
+.galeria { grid-auto-flow: dense; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-top: 2.5rem; }
+.trio img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); background: var(--linea); }
+@media (max-width: 620px) { .trio { grid-template-columns: 1fr; } }
+
+/* Redes con logotipo */
+.redes a { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; }
+.redes svg { flex: none; }
+
+/* Pareja de fotos de playas en Actividades */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; margin-top: 1.5rem; }
+.duo a { display: block; border-radius: var(--radio); overflow: hidden; background: var(--linea); }
+.duo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+@media (max-width: 520px) { .duo { grid-template-columns: 1fr; } }
