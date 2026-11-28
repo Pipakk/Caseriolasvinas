@@ -12,6 +12,8 @@ src/                         ← la web (esta carpeta es la que se publica)
 ├── cookies.html             ← política de cookies
 ├── condiciones.html         ← condiciones de reserva
 ├── estilos.css
+├── fuentes.css              ← tipografías Lora y Karla
+├── fuentes/                 ← ficheros de las tipografías
 ├── app.js                   ← menú, galería y calendario de disponibilidad y tarifas
 ├── consentimiento.js        ← aviso de cookies y bloqueo previo al consentimiento
 ├── tarifas.json             ← copia de respaldo de fechas y precios
@@ -38,7 +40,3 @@ Y abrir http://localhost:8765.
 
 Cualquier alojamiento de sitios estáticos sirve. En Cloudflare Pages: sin comando de compilación
 y con `src` como directorio de salida. Cada cambio en la rama `main` se publica solo.
-
-## Pendiente antes de publicar con el dominio definitivo
-
-- Servir las tipografías Lora y Karla desde la propia web en lugar de Google Fonts.
