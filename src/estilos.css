@@ -322,7 +322,7 @@ details ul.normas li { margin-bottom: .6rem; }
 /* Galería sin huecos y trío de gastronomía */
 .galeria { grid-auto-flow: dense; }
 .trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-top: 2.5rem; }
-.trio img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); background: var(--linea); }
+.trio img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--radio); background: var(--linea); }
 @media (max-width: 620px) { .trio { grid-template-columns: 1fr; } }
 
 /* Redes con logotipo */
@@ -334,3 +334,13 @@ details ul.normas li { margin-bottom: .6rem; }
 .duo a { display: block; border-radius: var(--radio); overflow: hidden; background: var(--linea); }
 .duo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 @media (max-width: 520px) { .duo { grid-template-columns: 1fr; } }
+
+/* Retrato del chef: se ancla arriba para no cortar las caras */
+.trio .trio__retrato { object-position: 50% 0; }
+
+/* Fotos del cielo estrellado y vídeos */
+.duo > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); background: var(--linea); }
+/* Un vídeo horizontal y otro vertical: las columnas se reparten para que queden a la misma altura */
+.videos { display: grid; grid-template-columns: 3.15fr 1fr; gap: .8rem; margin-top: 1rem; align-items: start; }
+.videos video { width: 100%; max-height: 80vh; border-radius: var(--radio); background: #0d0d0d; display: block; }
+@media (max-width: 620px) { .videos { grid-template-columns: 1fr; } }

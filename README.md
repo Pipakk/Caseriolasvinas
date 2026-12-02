@@ -17,7 +17,8 @@ src/                         ← la web (esta carpeta es la que se publica)
 ├── app.js                   ← menú, galería y calendario de disponibilidad y tarifas
 ├── consentimiento.js        ← aviso de cookies y bloqueo previo al consentimiento
 ├── tarifas.json             ← copia de respaldo de fechas y precios
-└── img/                     ← fotografías
+├── img/                     ← fotografías
+└── video/                   ← vídeos
 GUIA_HOJA_GOOGLE.md          ← cómo se editan las fechas y los precios
 hoja_caserio_las_vinas.xlsx  ← plantilla de la hoja de Google
 ```
